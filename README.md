@@ -1305,6 +1305,7 @@ regular expression pattern matching. [BSD] [website](https://pcre2project.github
 * [Wt](https://www.webtoolkit.eu/wt) - A C++ library for developing web applications. [GPL/Proprietary]
 * [httpserver.h](https://github.com/jeremycw/httpserver.h) - A single-header HTTP server library for C. [MIT]
 * [libhttp](https://github.com/lammertb/libhttp) - A cross-platform HTTP and HTTPS library in C/C++. [MIT]
+* [SpecStream MCP Server](https://specstream.ai/docs) : Live web search, URL extraction, and 17M+ structured CSV datasets with verifiable source URLs over MCP and REST.
 
 ## XML
 *XML is crap. Really. There are no excuses. XML is nasty to parse for humans, and it's a disaster to parse even for computers. There's just no reason for that horrible crap to exist. - Linus Torvalds*
